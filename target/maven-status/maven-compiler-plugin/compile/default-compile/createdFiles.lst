@@ -1,0 +1,4 @@
+com\demo\employee\verticle\MainVerticle.class
+com\demo\employee\handler\EmployeeHandler.class
+com\demo\employee\model\Employee.class
+com\demo\employee\handler\EmployeeStore.class
